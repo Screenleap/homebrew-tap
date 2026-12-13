@@ -5,23 +5,23 @@ class Screenleap < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.29/screenleap-darwin-arm64-0.1.29.tgz"
-      sha256 "f2185991847b4c1d6c497f29a7153abe6d8db22c513be350a456305aa85988e0"
+      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.30/screenleap-darwin-arm64-0.1.30.tgz"
+      sha256 "5cdc68125652cf1498f582932a289e99d167d2b6d27cf3a28d568ebfc73e41e0"
     end
     on_intel do
-      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.29/screenleap-darwin-x64-0.1.29.tgz"
-      sha256 "686e1ddd5df05b02688e1cbc0e74c6e06a15df9b709b45b0dcbd54007bc626f0"
+      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.30/screenleap-darwin-x64-0.1.30.tgz"
+      sha256 "6520bafad8d5ec9e6e7ce1451e9bf9a61ec9047c48284e559fe9e7651b6475f7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.29/screenleap-linux-arm64-0.1.29.tgz"
-      sha256 "d2180b6cea90913ae9b5ceed5502127d68e3d5b9d5b3ceb943a979d7f6269bf6"
+      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.30/screenleap-linux-arm64-0.1.30.tgz"
+      sha256 "f867292a73210928877deccb92d29b1579d452b6bed5272927c1a7d7611b1209"
     end
     on_intel do
-      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.29/screenleap-linux-x64-0.1.29.tgz"
-      sha256 "1d9d285439f82c023d75cff2eb25184e39a7cffa50e847666f54a77ceaeadf91"
+      url "https://github.com/Screenleap/screenleap-agent/releases/download/v0.1.30/screenleap-linux-x64-0.1.30.tgz"
+      sha256 "bf9f6e496447fc880beb5b66d6b69198e27a3dda32fcc6a953b34f388df27f29"
     end
   end
 
